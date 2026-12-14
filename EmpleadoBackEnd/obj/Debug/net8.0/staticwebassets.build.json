@@ -1,11 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "NsDax48SJTHqMITkEF2aAsH/AeL+zcz6w1oAUgHaD3M=",
-  "Source": "ExamenBackEnd",
-  "BasePath": "_content/ExamenBackEnd",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": []
-}
+{"Version":1,"Hash":"qMbM/Aib0JBSFbYhr6hIQtqEnDaYNOr7eFM/rAuI12U=","Source":"ExamenBackEnd","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}

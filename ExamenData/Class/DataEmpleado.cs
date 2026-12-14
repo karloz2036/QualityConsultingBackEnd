@@ -66,7 +66,20 @@ namespace ExamenData.Class
                         lstEmpleados.Add(empleado);
                     }
                 }
+
+
+                //codigo agregado para general una vulnerabilidad de SQL Injection
+                var query = "select * from empleado where Nombre = '" + lstEmpleados[0].Nombre + "'";
+                SqlCommand cmdTest = new SqlCommand(query, conn);
+                cmdTest.CommandType = CommandType.Text;
+
+                DataTable dtTest = new DataTable();
+                SqlDataAdapter da = new SqlDataAdapter(cmdTest);
+                da.Fill(dtTest);
             }
+
+
+
 
             return lstEmpleados;
         }

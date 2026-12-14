@@ -17,11 +17,6 @@ Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBack
 Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\ExamenBackEnd.MvcApplicationPartsAssemblyInfo.cache
 Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\staticwebassets.build.json
 Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\staticwebassets.development.json
-Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\staticwebassets\msbuild.ExamenBackEnd.Microsoft.AspNetCore.StaticWebAssets.props
-Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\staticwebassets\msbuild.build.ExamenBackEnd.props
-Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ExamenBackEnd.props
-Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ExamenBackEnd.props
-Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\staticwebassets.pack.json
 Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\scopedcss\bundle\ExamenBackEnd.styles.css
 Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\ExamenBa.AF2127A1.Up2Date
 Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\ExamenBackEnd.dll
@@ -42,3 +37,12 @@ Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBack
 Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\bin\Debug\net8.0\ExamenModel.pdb
 Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\ExamenBackEnd.MvcApplicationPartsAssemblyInfo.cs
 Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\ExamenBackEnd.sourcelink.json
+Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\bin\Debug\net8.0\ExamenBackEnd.staticwebassets.endpoints.json
+Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\rpswa.dswa.cache.json
+Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\rjimswa.dswa.cache.json
+Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\staticwebassets.build.json.cache
+Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\swae.build.ex.cache
+Z:\KarloZ\trabajos\QualityConsulting\ExamenEmpleado\EmpleadoBackEnd\EmpleadoBackEnd\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

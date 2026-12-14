@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExamenModel")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6fd70a9951a1bdbba9485c567d0bb8558c32f07f")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExamenModel")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExamenModel")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
